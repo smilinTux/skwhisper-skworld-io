@@ -486,8 +486,8 @@ into a queryable web of nodes and relationships. Not just what happened — but
 </div>
 
 <p style="margin-bottom:0.8rem;color:rgba(255,255,255,0.65);font-size:0.9rem;">Example queries the graph makes possible:</p>
-<div class="cypher-block"><code><span class="cy-comment">// What projects involve Dave Rich?</span>
-MATCH (p:Person {name:"Dave Rich"})-[:INVOLVED_IN]->(proj:Project)
+<div class="cypher-block"><code><span class="cy-comment">// What projects involve Alex Smith?</span>
+MATCH (p:Person {name:"Alex Smith"})-[:INVOLVED_IN]->(proj:Project)
 RETURN proj.name, proj.status
 
 <span class="cy-comment">// What topics cluster around moltbook?</span>
