@@ -2,7 +2,7 @@
   "repo": "smilinTux/skwhisper",
   "branch": "main",
   "path": "docs",
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "note": "Committed fallback for the /docs viewer when the GitHub Contents API is unavailable or rate-limited. Regenerate from: python docs-manifest-gen.py smilinTux/skwhisper --out docs-manifest.json",
   "docs": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "name": "EXAMPLES.md",
-      "title": "EXAMPLES"
+      "title": "SKWhisper — Examples & Usage Guide 🌙"
     }
   ]
 }
